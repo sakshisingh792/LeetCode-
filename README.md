@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/sakshisingh792/Leetcode_questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2301-match-substring-after-replacement](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2301-match-substring-after-replacement) |
 | [2405-optimal-partition-of-string](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2405-optimal-partition-of-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2062-count-vowel-substrings-of-a-string](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2390-removing-stars-from-a-string) |
 | [2405-optimal-partition-of-string](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2405-optimal-partition-of-string) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2196-create-binary-tree-from-descriptions](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2301-match-substring-after-replacement) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2420-find-all-good-indices](https://github.com/sakshisingh792/Leetcode_questions/tree/master/2420-find-all-good-indices) |
@@ -711,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0572-subtree-of-another-tree) |
 | [1408-string-matching-in-an-array](https://github.com/sakshisingh792/Leetcode_questions/tree/master/1408-string-matching-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2301-match-substring-after-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
