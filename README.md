@@ -984,6 +984,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0200-number-of-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 ## Randomized
 |  |
 | ------- |
@@ -1081,6 +1082,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0662-maximum-width-of-binary-tree](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -1147,6 +1149,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0662-maximum-width-of-binary-tree](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 ## Backtracking
 |  |
 | ------- |
@@ -1325,4 +1328,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0204-count-primes) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
