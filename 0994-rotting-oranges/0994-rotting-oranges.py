@@ -1,60 +1,45 @@
+
 from collections import deque
 
 class Solution:
-    def orangesRotting(self, grid: List[List[int]]) -> int:
+    def orangesRotting(self, grid: list[list[int]]) -> int:
+        rows = len(grid)
+        col = len(grid[0])
 
-        m = len(grid)
-        n = len(grid[0])
-
+        fresh_count = 0
         q = deque()
-        fresh = 0
 
-        
-        for i in range(m):
-            for j in range(n):
-                if grid[i][j] == 2:
-                    q.append((i, j))
-                elif grid[i][j] == 1:
-                    fresh += 1
-
-        
-        if fresh == 0:
-            return 0
-
-    
-        directions = [(0,1), (0,-1), (1,0), (-1,0)]
+        for r in range(rows):
+            for c in range(col):
+                if grid[r][c] == 2:
+                    q.append((r, c))
+                elif grid[r][c] == 1:
+                    fresh_count += 1
 
         minutes = 0
 
-        
-        while q:
+        while len(q) != 0 and fresh_count > 0:
+            rotten = len(q)
 
-            size = len(q)
-            rotten = False
+            for _ in range(rotten):
+                i, j = q.popleft()
 
-            for _ in range(size):
+                for dx, dy in [(0,1), (0,-1), (1,0), (-1,0)]:
+                    new_i, new_j = i + dx, j + dy
 
-                r, c = q.popleft()
+                    if new_i < 0 or new_i >= rows or new_j < 0 or new_j >= col:
+                        continue
 
-                for dr, dc in directions:
+                    if grid[new_i][new_j] != 1:
+                        continue
 
-                    nr = r + dr
-                    nc = c + dc
+                    grid[new_i][new_j] = 2
+                    fresh_count -= 1
+                    q.append((new_i, new_j))
 
-                    if (0 <= nr < m and
-                        0 <= nc < n and
-                        grid[nr][nc] == 1):
+            minutes += 1
 
-                        grid[nr][nc] = 2
-                        fresh -= 1
-                        q.append((nr, nc))
-                        rotten = True
-
-            if rotten:
-                minutes += 1
-
-
-        if fresh > 0:
+        if fresh_count > 0:
             return -1
-
-        return minutes
+        else:
+            return minutes
