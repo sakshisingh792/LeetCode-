@@ -1,28 +1,37 @@
+
+from collections import deque
+from copy import deepcopy
+
 class Solution:
     def floodFill(self, image: list[list[int]], sr: int, sc: int, color: int) -> list[list[int]]:
-        def dfs(i,j,r,c,initial,visi):
-            if i<0 or i>=r or j<0 or j>=c:
-                return 
-            if visi[i][j] !=initial:
-                return 
 
-            if visi[i][j]==color:
-                return 
-            visi[i][j]=color    
+        r = len(image)
+        c = len(image[0])
 
-            dfs(i+1,j,r,c,initial,visi) 
-            dfs(i-1,j,r,c,initial,visi) 
-            dfs(i,j+1,r,c,initial,visi)
-            dfs(i,j-1,r,c,initial,visi)           
+        visi = deepcopy(image)
+        initial = image[sr][sc]
 
-        if image[sr][sc]==color :
+        if image[sr][sc] == color:
             return image
-        r=len(image)
-        c=len(image[0])
-        initial=image[sr][sc] 
-        visi=deepcopy(image)  
-        dfs(sr,sc,r,c,initial,visi) 
-        return visi    
-                  
-                  
-        
+
+        q = deque()
+        q.append((sr, sc))
+        visi[sr][sc] = color
+
+        while q:
+            i, j = q.popleft()
+
+            for x, y in [(0,1), (0,-1), (1,0), (-1,0)]:
+                new_i = i + x
+                new_j = j + y
+
+                if new_i < 0 or new_i >= r or new_j < 0 or new_j >= c:
+                    continue
+
+                if visi[new_i][new_j] != initial:
+                    continue
+
+                visi[new_i][new_j] = color
+                q.append((new_i, new_j))
+
+        return visi
