@@ -991,6 +991,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0200-number-of-islands) |
+| [0684-redundant-connection](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 ## Randomized
 |  |
@@ -1087,6 +1088,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0637-average-of-levels-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -1155,6 +1157,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0637-average-of-levels-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/sakshisingh792/Leetcode_questions/tree/master/0994-rotting-oranges) |
@@ -1341,5 +1344,6 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sakshisingh792/HackWithInfyLNCT26/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
